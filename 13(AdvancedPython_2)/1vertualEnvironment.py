@@ -1,0 +1,1 @@
+# basically iska matlab hota hai ki eqak virtual envirinment create karna jisme ham us version vo install/copy karke rakh sakte hai aur at the time use kar sakte hai. this wiill seperate from new or letest version . 

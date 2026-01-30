@@ -1,0 +1,2 @@
+if(n := len([1,2,3,4,5])) > 3:  # fayada ye hai ki length ko "n" me assign bhi kar diye aur compare bhi kar diye ki agar 3 se bara hai to andar ka statement run karo
+  print(f"List is too long ({n} elements , expected <= 3)")
